@@ -1,0 +1,64 @@
+.form-contenedor {
+    -fx-background-color: #171b22;
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.form-titulo {
+    -fx-text-fill: #f8fafc;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.form-seccion {
+    -fx-text-fill: #f59e0b;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.form-label {
+    -fx-text-fill: #d4dce8;
+}
+
+.form-input {
+    -fx-background-color: #222834;
+    -fx-text-fill: #f8fafc;
+    -fx-border-color: #394458;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.form-check {
+    -fx-text-fill: #e2e8f0;
+}
+
+.subpanel-tipo {
+    -fx-background-color: #1e2430;
+    -fx-padding: 10;
+    -fx-background-radius: 5;
+    -fx-border-color: #2e3748;
+    -fx-border-radius: 5;
+}
+
+.subpanel-tipo:disabled {
+    -fx-opacity: 0.45;
+}
+
+.mensaje-error {
+    -fx-text-fill: #f87171;
+    -fx-font-weight: bold;
+}
+
+.btn-guardar {
+    -fx-background-color: #16a34a;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 7 16 7 16;
+    -fx-background-radius: 5;
+}
+
+.btn-cancelar {
+    -fx-background-color: #334155;
+    -fx-text-fill: #f1f5f9;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+}

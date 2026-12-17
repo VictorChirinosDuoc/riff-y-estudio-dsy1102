@@ -1,0 +1,173 @@
+.root, .main-studio-tema {
+    -fx-background-color: #14171d;
+    -fx-font-family: "Segoe UI", "Inter", sans-serif;
+}
+
+.top-bar {
+    -fx-background-color: #1c212b;
+    -fx-border-color: #2c3444;
+    -fx-border-width: 0 0 1 0;
+}
+
+.titulo-app {
+    -fx-text-fill: #f4f6fa;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo-app {
+    -fx-text-fill: #9aa5b8;
+    -fx-font-size: 12px;
+}
+
+.barra-filtros {
+    -fx-background-color: #14171d;
+    -fx-padding: 10 12 10 12;
+    -fx-background-radius: 6;
+    -fx-border-color: #2b3342;
+    -fx-border-radius: 6;
+}
+
+.etiqueta-filtro {
+    -fx-text-fill: #d6dde8;
+    -fx-font-weight: bold;
+}
+
+.campo-texto, .combo-filtro {
+    -fx-background-color: #222834;
+    -fx-text-fill: #f4f6fa;
+    -fx-prompt-text-fill: #7d889c;
+    -fx-border-color: #3a4559;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.btn-primario {
+    -fx-background-color: #e06d2b;
+    -fx-text-fill: #ffffff;
+    -fx-font-weight: bold;
+    -fx-padding: 7 14 7 14;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #f07d3a;
+}
+
+.btn-secundario {
+    -fx-background-color: #2b3548;
+    -fx-text-fill: #e8eef7;
+    -fx-padding: 7 12 7 12;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-peligro {
+    -fx-background-color: #8f2d35;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 7 12 7 12;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.btn-neutro {
+    -fx-background-color: #232a36;
+    -fx-text-fill: #c8d1e0;
+    -fx-border-color: #394357;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 6 12 6 12;
+}
+
+.centro-tabla {
+    -fx-background-color: #14171d;
+}
+
+.tabla-sesiones {
+    -fx-background-color: #1a1f29;
+    -fx-control-inner-background: #1a1f29;
+    -fx-table-cell-border-color: #28303e;
+}
+
+.tabla-sesiones .column-header-background,
+.tabla-sesiones .column-header-background .filler,
+.tabla-sesiones .column-header {
+    -fx-background-color: #222936;
+}
+
+.tabla-sesiones .column-header .label {
+    -fx-text-fill: #f4f6fa;
+    -fx-font-weight: bold;
+}
+
+.tabla-sesiones .table-row-cell {
+    -fx-background-color: #1a1f29;
+}
+
+.tabla-sesiones .table-row-cell .table-cell {
+    -fx-text-fill: #f1f5f9;
+}
+
+.tabla-sesiones .table-row-cell:empty {
+    -fx-background-color: #14171d;
+}
+
+.tabla-sesiones .table-row-cell:empty .table-cell {
+    -fx-border-width: 0px;
+}
+
+.tabla-sesiones .table-row-cell:selected {
+    -fx-background-color: #2563eb;
+}
+
+.tabla-sesiones .table-row-cell:selected .table-cell {
+    -fx-text-fill: #ffffff;
+}
+
+.combo-filtro .list-cell {
+    -fx-text-fill: #f4f6fa;
+    -fx-background-color: #222834;
+}
+
+/* Estilos visuales por fila según estado (Variante I2) */
+.fila-estado-agendada {
+    -fx-background-color: rgba(59, 130, 246, 0.25);
+}
+
+.fila-estado-en-proceso {
+    -fx-background-color: rgba(245, 158, 11, 0.25);
+}
+
+.fila-estado-revision {
+    -fx-background-color: rgba(168, 85, 247, 0.25);
+}
+
+.fila-estado-entregada {
+    -fx-background-color: rgba(34, 197, 94, 0.25);
+}
+
+.panel-indicadores {
+    -fx-background-color: #1c222d;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 6;
+    -fx-border-color: #2d3647;
+    -fx-border-radius: 6;
+}
+
+.indicador-dato {
+    -fx-text-fill: #f59e0b;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.barra-estado {
+    -fx-background-color: #191e27;
+    -fx-border-color: #2a3240;
+    -fx-border-width: 1 0 0 0;
+}
+
+.texto-estado {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 12px;
+}

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="rootForm" spacing="12.0" prefWidth="540.0" styleClass="form-contenedor"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.duoc.riffestudio.controller.SesionFormController">
+    <padding>
+        <Insets top="18.0" right="22.0" bottom="18.0" left="22.0"/>
+    </padding>
+
+    <Label fx:id="lblTituloFormulario" text="Registrar Sesión de Estudio" styleClass="form-titulo"/>
+    <Separator/>
+
+    <GridPane hgap="10.0" vgap="10.0">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="170.0"/>
+            <ColumnConstraints prefWidth="310.0"/>
+        </columnConstraints>
+
+        <Label text="Código (SES-XXXX):" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtCodigo" promptText="SES-1004" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Tipo de sesión:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+        <ComboBox fx:id="cmbTipoSesion" prefWidth="310.0" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Título del proyecto:" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtTituloProyecto" promptText="Nombre del álbum, single o pieza" GridPane.rowIndex="2" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Horas estimadas (1-24):" GridPane.rowIndex="3" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtHorasEstimadas" promptText="1 a 24" GridPane.rowIndex="3" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Tarifa base por hora ($):" GridPane.rowIndex="4" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtTarifaBaseHora" promptText="Ej.: 35000" GridPane.rowIndex="4" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Estado:" GridPane.rowIndex="5" GridPane.columnIndex="0" styleClass="form-label"/>
+        <ComboBox fx:id="cmbEstado" prefWidth="310.0" GridPane.rowIndex="5" GridPane.columnIndex="1" styleClass="form-input"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Cliente / Productor asociado (existente o nuevo)" styleClass="form-seccion"/>
+
+    <GridPane hgap="10.0" vgap="8.0">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="170.0"/>
+            <ColumnConstraints prefWidth="310.0"/>
+        </columnConstraints>
+
+        <Label text="Cliente registrado:" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+        <ComboBox fx:id="cmbClienteExistente" prefWidth="310.0" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="RUT:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtRutCliente" promptText="17.452.890-3" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Nombre contacto:" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtNombreCliente" promptText="Nombre completo" GridPane.rowIndex="2" GridPane.columnIndex="1" styleClass="form-input"/>
+
+        <Label text="Teléfono:" GridPane.rowIndex="3" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtTelefonoCliente" promptText="+56 9 8412 3310" GridPane.rowIndex="3" GridPane.columnIndex="1" styleClass="form-input"/>
+    </GridPane>
+
+    <Separator/>
+    <Label text="Parámetros específicos según tipo de sesión" styleClass="form-seccion"/>
+
+    <GridPane fx:id="panelGrabacion" hgap="10.0" vgap="8.0" styleClass="subpanel-tipo">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="170.0"/>
+            <ColumnConstraints prefWidth="310.0"/>
+        </columnConstraints>
+        <Label text="Canales (1-64):" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtCantidadCanales" promptText="1 a 64" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="form-input"/>
+        <Label text="Batería acústica:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+        <CheckBox fx:id="chkBateriaAcustica" text="Requiere batería acústica (+$25.000)" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="form-check"/>
+    </GridPane>
+
+    <GridPane fx:id="panelMezcla" hgap="10.0" vgap="8.0" styleClass="subpanel-tipo">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="170.0"/>
+            <ColumnConstraints prefWidth="310.0"/>
+        </columnConstraints>
+        <Label text="Pistas (1-256):" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtCantidadPistas" promptText="1 a 256" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="form-input"/>
+        <Label text="Formato de entrega:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+        <ComboBox fx:id="cmbFormatoEntrega" prefWidth="310.0" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="form-input"/>
+    </GridPane>
+
+    <GridPane fx:id="panelPostproduccion" hgap="10.0" vgap="8.0" styleClass="subpanel-tipo">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="170.0"/>
+            <ColumnConstraints prefWidth="310.0"/>
+        </columnConstraints>
+        <Label text="Duración (1-180 min):" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+        <TextField fx:id="txtDuracionMinutos" promptText="1 a 180" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="form-input"/>
+        <Label text="Tipo de proyecto:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+        <ComboBox fx:id="cmbTipoPostproduccion" prefWidth="310.0" GridPane.rowIndex="1" GridPane.columnIndex="1" styleClass="form-input"/>
+    </GridPane>
+
+    <Label fx:id="lblErrorFormulario" text="" wrapText="true" styleClass="mensaje-error"/>
+
+    <HBox spacing="12.0" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar" styleClass="btn-cancelar"/>
+        <Button fx:id="btnGuardar" text="Guardar sesión" onAction="#onGuardar" styleClass="btn-guardar"/>
+    </HBox>
+</VBox>
